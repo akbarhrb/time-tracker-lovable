@@ -1,0 +1,122 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 210 20% 98%;
+    --foreground: 210 30% 25%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 210 30% 25%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 210 30% 25%;
+
+    --primary: 178 60% 48%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 210 20% 92%;
+    --secondary-foreground: 210 28% 35%;
+
+    --muted: 210 15% 94%;
+    --muted-foreground: 210 15% 45%;
+
+    --accent: 178 60% 48%;
+    --accent-foreground: 0 0% 100%;
+
+    --success: 142 76% 36%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 210 20% 88%;
+    --input: 210 20% 88%;
+    --ring: 178 60% 48%;
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 210 30% 25%;
+    --sidebar-primary: 178 60% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 210 20% 95%;
+    --sidebar-accent-foreground: 210 30% 25%;
+    --sidebar-border: 210 20% 90%;
+    --sidebar-ring: 178 60% 48%;
+  }
+
+  .dark {
+    --background: 210 25% 12%;
+    --foreground: 0 0% 95%;
+
+    --card: 210 25% 16%;
+    --card-foreground: 0 0% 95%;
+
+    --popover: 210 25% 16%;
+    --popover-foreground: 0 0% 95%;
+
+    --primary: 178 55% 55%;
+    --primary-foreground: 210 25% 15%;
+
+    --secondary: 210 25% 22%;
+    --secondary-foreground: 0 0% 95%;
+
+    --muted: 210 25% 20%;
+    --muted-foreground: 210 15% 65%;
+
+    --accent: 178 55% 55%;
+    --accent-foreground: 210 25% 15%;
+
+    --success: 142 76% 45%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 38 92% 55%;
+    --warning-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 210 25% 28%;
+    --input: 210 25% 28%;
+    --ring: 178 55% 55%;
+
+    --sidebar-background: 210 25% 15%;
+    --sidebar-foreground: 0 0% 95%;
+    --sidebar-primary: 178 55% 55%;
+    --sidebar-primary-foreground: 210 25% 15%;
+    --sidebar-accent: 210 25% 20%;
+    --sidebar-accent-foreground: 0 0% 95%;
+    --sidebar-border: 210 25% 25%;
+    --sidebar-ring: 178 55% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', sans-serif;
+  }
+
+  /* Arabic font when RTL is active */
+  [dir="rtl"] body {
+    font-family: 'Cairo', sans-serif;
+  }
+
+  /* RTL-aware logical properties */
+  [dir="rtl"] {
+    text-align: start;
+  }
+}
